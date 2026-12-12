@@ -1,0 +1,10 @@
+# Plan of Action — AETHER Implementation Summary
+
+1. **Environment & Constraints**: Set up an isolated Python 3.14 `.venv` with classical computer vision packages only (`numpy`, `opencv-python`, `scipy`, `scikit-image`, `pytest`), ensuring zero neural networks, pretrained weights, or external APIs.
+2. **Preprocessing & Illumination Normalisation (`aether/preprocess.py`)**: Implemented aspect-preserving resizing (`max_long_edge=960`), Minkowski $p=6$ Shades-of-Gray white balance, Lab `L*` CLAHE, bilateral denoising, and Scharr gradient magnitude computation.
+3. **SLIC Superpixels & Region Adjacency Graph (`aether/superpixels.py`)**: Computed Lab-space SLIC superpixels and a vectorised RAG weighting Lab $\Delta E$ and boundary gradient strength.
+4. **Candidate Generation (`aether/candidates.py`)**: Built a foreground probability map combining Lab chroma, HSV saturation, border-estimated background Lab distance, and edge energy, refined via superpixel pooling, Otsu thresholding, morphology, and hole filling.
+5. **Touching Fruit Separation & Hypothesis Evaluation (`aether/separation.py`, `aether/hypothesis.py`)**: Applied Euclidean distance transform peak detection and gradient-weighted watershed, followed by explicit merge/split hypothesis testing using seam edge energy, circularity/solidity gain, colour difference, and scale consistency.
+6. **Feature Extraction & Exemplar Classification (`aether/features.py`, `aether/exemplars.py`, `aether/classifier.py`)**: Extracted highlight-filtered Lab quantiles, 2D HS histograms, multi-scale uniform LBP, HOG, and shape descriptors; matched against user-selected apple/orange exemplars with transparent weighted scoring and `unknown` rejection.
+7. **Deduplication, Verification & Export (`aether/postprocess.py`, `aether/visualize.py`, `main.py`)**: Enforced mask-IoU/containment deduplication, disjoint instance verification, annotated image rendering, and JSON/CSV export.
+8. **Verification (`tests/`)**: Built a procedural synthetic benchmark and `pytest` suite covering preprocessing, separation/hypothesis logic, classification/rejection, and end-to-end execution.

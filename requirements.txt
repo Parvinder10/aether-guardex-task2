@@ -1,0 +1,8 @@
+# Runtime dependencies (classical computer vision only)
+numpy>=1.26          # Vectorised array operations and histogram/feature math
+opencv-python>=4.9   # Colour spaces, CLAHE, bilateral filter, Scharr/Sobel, morphology, EDT, contours, ROI UI
+scipy>=1.12          # Binary hole filling (specular highlight recovery)
+scikit-image>=0.23   # SLIC superpixels, local maxima peak detection, watershed, uniform LBP
+
+# Testing
+pytest>=8.0          # Automated unit and end-to-end test suite
