@@ -61,7 +61,8 @@ class AetherConfig:
     min_confidence_threshold: float = 0.44
     min_class_margin: float = 0.05
     min_candidate_solidity: float = 0.68
-    min_candidate_circularity: float = 0.42
+    min_candidate_circularity: float = 0.34
+    min_relative_radius: float = 0.48
 
     # 9. Deduplication & separation verification
     dedup_iou_threshold: float = 0.30

@@ -45,22 +45,7 @@ class AetherPipeline:
         sp_graph = build_superpixel_graph(prep, self.cfg)
         timing_ms["superpixels_rag"] = (time.perf_counter() - s) * 1000.0
 
-        # Stage 3: Candidate Generation
-        s = time.perf_counter()
-        raw_candidates = generate_candidates(prep, sp_graph, self.cfg)
-        timing_ms["candidates"] = (time.perf_counter() - s) * 1000.0
-
-        # Stage 4: Touching Fruit Separation (EDT + Watershed)
-        s = time.perf_counter()
-        clusters = separate_touching_candidates(raw_candidates, prep, self.cfg)
-        timing_ms["separation"] = (time.perf_counter() - s) * 1000.0
-
-        # Stage 5: Merge / Split Hypothesis Evaluation
-        s = time.perf_counter()
-        candidates = evaluate_hypotheses(clusters, prep, self.cfg)
-        timing_ms["hypothesis"] = (time.perf_counter() - s) * 1000.0
-
-        # Stage 6 & 7: Global Texture Maps + Exemplar Prototypes
+        # Stage 6 & 7 (pre-computed): Global Texture Maps + Exemplar Prototypes
         s = time.perf_counter()
         texture_maps = compute_global_texture_maps(prep, self.cfg)
         if prototypes is None:
@@ -77,6 +62,21 @@ class AetherPipeline:
                 boxes_in_orig_coords=boxes_in_orig_coords,
             )
         timing_ms["exemplars"] = (time.perf_counter() - s) * 1000.0
+
+        # Stage 3: Candidate Generation (unsupervised + exemplar saliency)
+        s = time.perf_counter()
+        raw_candidates = generate_candidates(prep, sp_graph, self.cfg, prototypes=prototypes)
+        timing_ms["candidates"] = (time.perf_counter() - s) * 1000.0
+
+        # Stage 4: Touching Fruit Separation (EDT + Watershed)
+        s = time.perf_counter()
+        clusters = separate_touching_candidates(raw_candidates, prep, self.cfg)
+        timing_ms["separation"] = (time.perf_counter() - s) * 1000.0
+
+        # Stage 5: Merge / Split Hypothesis Evaluation
+        s = time.perf_counter()
+        candidates = evaluate_hypotheses(clusters, prep, self.cfg)
+        timing_ms["hypothesis"] = (time.perf_counter() - s) * 1000.0
 
         # Stage 8: Feature Extraction & Evidence-Driven Classification
         s = time.perf_counter()

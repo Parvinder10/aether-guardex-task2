@@ -90,13 +90,15 @@ def extract_features(
     if hog_sum > 0:
         hog_hist /= hog_sum
 
-    # Shape descriptors on full mask
-    u8 = cand.mask.astype(np.uint8)
+    # Shape descriptors on lightly closed mask to avoid 1-2px jagged perimeter inflation
+    u8 = cv2.morphologyEx(cand.mask.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((5, 5), dtype=np.uint8))
     contours, _ = cv2.findContours(u8, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
     if contours:
         cnt = max(contours, key=cv2.contourArea)
         c_area = float(cv2.contourArea(cnt))
-        perim = float(cv2.arcLength(cnt, True))
+        raw_perim = float(cv2.arcLength(cnt, True))
+        cnt_poly = cv2.approxPolyDP(cnt, 0.012 * raw_perim, True)
+        perim = float(cv2.arcLength(cnt_poly, True))
         circularity = min(1.0, (4.0 * np.pi * c_area) / max(perim * perim, 1e-6))
         hull = cv2.convexHull(cnt)
         hull_area = float(cv2.contourArea(hull))

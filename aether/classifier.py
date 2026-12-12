@@ -91,9 +91,13 @@ def classify_candidate(
 
     best_score = max(apple_score, orange_score)
     margin = abs(apple_score - orange_score)
+    min_proto_radius = min(prototypes["apple"].mean_radius, prototypes["orange"].mean_radius)
 
-    # Reject geometrically invalid or ambiguous/low-evidence regions
-    if feat.solidity < cfg.min_candidate_solidity or feat.circularity < cfg.min_candidate_circularity:
+    # Reject geometrically invalid, undersized, or ambiguous/low-evidence regions
+    if feat.equiv_radius < cfg.min_relative_radius * min_proto_radius:
+        label = "unknown"
+        reason = f"rejected_size(r={feat.equiv_radius:.1f}<{cfg.min_relative_radius * min_proto_radius:.1f})"
+    elif feat.solidity < cfg.min_candidate_solidity or feat.circularity < cfg.min_candidate_circularity:
         label = "unknown"
         reason = f"rejected_shape(circ={feat.circularity:.2f},sol={feat.solidity:.2f})"
     elif best_score < cfg.min_confidence_threshold:
