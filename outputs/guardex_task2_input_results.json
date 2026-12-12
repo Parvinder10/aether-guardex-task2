@@ -1,52 +1,52 @@
 {
   "image_shape": [
-    576,
+    768,
     1024
   ],
   "counts": {
     "apple": 5,
-    "orange": 4,
-    "total_fruits": 9,
-    "uncertain": 3
+    "orange": 5,
+    "total_fruits": 10,
+    "uncertain": 0
   },
   "timing_ms": {
-    "preprocess": 120.07,
-    "superpixels_rag": 706.82,
-    "exemplars": 207.9,
-    "candidates": 138.57,
-    "separation": 132.61,
-    "hypothesis": 119.7,
-    "classify": 60.27,
-    "postprocess": 33.73,
-    "total": 1519.68
+    "preprocess": 325.95,
+    "superpixels_rag": 1412.33,
+    "exemplars": 305.05,
+    "candidates": 478.16,
+    "separation": 482.96,
+    "hypothesis": 1326.0,
+    "classify": 366.96,
+    "postprocess": 213.93,
+    "total": 4911.39
   },
   "detections": [
     {
       "instance_id": 1,
       "label": "orange",
       "bbox": [
-        427,
-        227,
-        549,
-        347
+        547,
+        352,
+        724,
+        531
       ],
       "centroid": [
-        486.22,
-        285.58
+        634.99,
+        435.04
       ],
-      "area_px": 11315,
-      "evidence_score": 0.9778,
+      "area_px": 22614,
+      "evidence_score": 0.957,
       "evidence": {
-        "color_apple": 0.1892,
-        "color_orange": 0.9787,
-        "texture_apple": 0.8842,
-        "texture_orange": 0.991,
-        "shape_score": 0.9914,
-        "size_apple": 0.9446,
-        "size_orange": 0.9097,
-        "apple_score": 0.5196,
-        "orange_score": 0.9778,
-        "margin": 0.4582,
+        "color_apple": 0.2416,
+        "color_orange": 0.9697,
+        "texture_apple": 0.8975,
+        "texture_orange": 0.9919,
+        "shape_score": 0.8757,
+        "size_apple": 0.8238,
+        "size_orange": 0.882,
+        "apple_score": 0.5283,
+        "orange_score": 0.957,
+        "margin": 0.4287,
         "reason": "accepted_orange"
       }
     },
@@ -54,144 +54,144 @@
       "instance_id": 2,
       "label": "apple",
       "bbox": [
-        353,
-        132,
-        466,
-        287
+        460,
+        221,
+        628,
+        401
       ],
       "centroid": [
-        412.65,
-        192.97
+        541.2,
+        308.51
       ],
-      "area_px": 10243,
-      "evidence_score": 0.8555,
+      "area_px": 22548,
+      "evidence_score": 0.9483,
       "evidence": {
-        "color_apple": 0.7853,
-        "color_orange": 0.1789,
-        "texture_apple": 0.9931,
-        "texture_orange": 0.8755,
-        "shape_score": 0.8062,
-        "size_apple": 0.9816,
-        "size_orange": 0.9829,
-        "apple_score": 0.8555,
-        "orange_score": 0.4927,
-        "margin": 0.3628,
+        "color_apple": 0.9392,
+        "color_orange": 0.2663,
+        "texture_apple": 0.9965,
+        "texture_orange": 0.9165,
+        "shape_score": 0.9713,
+        "size_apple": 0.8258,
+        "size_orange": 0.8841,
+        "apple_score": 0.9483,
+        "orange_score": 0.5629,
+        "margin": 0.3854,
         "reason": "accepted_apple"
       }
     },
     {
       "instance_id": 3,
-      "label": "orange",
+      "label": "apple",
       "bbox": [
-        694,
-        254,
-        834,
-        383
+        469,
+        494,
+        668,
+        690
       ],
       "centroid": [
-        768.4,
-        313.51
+        568.26,
+        588.69
       ],
-      "area_px": 12387,
-      "evidence_score": 0.8543,
+      "area_px": 29072,
+      "evidence_score": 0.8779,
       "evidence": {
-        "color_apple": 0.2022,
-        "color_orange": 0.801,
-        "texture_apple": 0.9267,
-        "texture_orange": 0.9717,
-        "shape_score": 0.8602,
-        "size_apple": 0.8789,
-        "size_orange": 0.8449,
-        "apple_score": 0.5164,
-        "orange_score": 0.8543,
-        "margin": 0.3379,
-        "reason": "accepted_orange"
+        "color_apple": 0.8428,
+        "color_orange": 0.2766,
+        "texture_apple": 0.9825,
+        "texture_orange": 0.9279,
+        "shape_score": 0.9683,
+        "size_apple": 0.6567,
+        "size_orange": 0.7096,
+        "apple_score": 0.8779,
+        "orange_score": 0.5571,
+        "margin": 0.3209,
+        "reason": "accepted_apple"
       }
     },
     {
       "instance_id": 4,
       "label": "orange",
       "bbox": [
-        457,
-        157,
-        569,
-        262
+        627,
+        126,
+        799,
+        299
       ],
       "centroid": [
-        514.66,
-        202.44
+        709.47,
+        211.56
       ],
-      "area_px": 7473,
-      "evidence_score": 0.8451,
+      "area_px": 23471,
+      "evidence_score": 0.8425,
       "evidence": {
-        "color_apple": 0.1972,
-        "color_orange": 0.8017,
-        "texture_apple": 0.8724,
-        "texture_orange": 0.9664,
-        "shape_score": 0.811,
-        "size_apple": 0.7908,
-        "size_orange": 0.8154,
-        "apple_score": 0.4872,
-        "orange_score": 0.8451,
-        "margin": 0.3579,
+        "color_apple": 0.3514,
+        "color_orange": 0.7518,
+        "texture_apple": 0.8602,
+        "texture_orange": 0.9725,
+        "shape_score": 0.9786,
+        "size_apple": 0.798,
+        "size_orange": 0.8555,
+        "apple_score": 0.5896,
+        "orange_score": 0.8425,
+        "margin": 0.2529,
         "reason": "accepted_orange"
       }
     },
     {
       "instance_id": 5,
-      "label": "apple",
+      "label": "orange",
       "bbox": [
-        609,
-        316,
-        751,
-        436
+        711,
+        403,
+        934,
+        592
       ],
       "centroid": [
-        679.64,
-        375.6
+        828.16,
+        498.94
       ],
-      "area_px": 12262,
-      "evidence_score": 0.842,
+      "area_px": 31231,
+      "evidence_score": 0.8217,
       "evidence": {
-        "color_apple": 0.7446,
-        "color_orange": 0.0886,
-        "texture_apple": 0.9887,
-        "texture_orange": 0.823,
-        "shape_score": 0.953,
-        "size_apple": 0.8862,
-        "size_orange": 0.8521,
-        "apple_score": 0.842,
-        "orange_score": 0.437,
-        "margin": 0.405,
-        "reason": "accepted_apple"
+        "color_apple": 0.2649,
+        "color_orange": 0.7436,
+        "texture_apple": 0.9438,
+        "texture_orange": 0.9725,
+        "shape_score": 0.9713,
+        "size_apple": 0.6123,
+        "size_orange": 0.6635,
+        "apple_score": 0.5472,
+        "orange_score": 0.8217,
+        "margin": 0.2746,
+        "reason": "accepted_orange"
       }
     },
     {
       "instance_id": 6,
       "label": "apple",
       "bbox": [
-        246,
-        172,
-        385,
-        286
+        308,
+        419,
+        493,
+        577
       ],
       "centroid": [
-        306.57,
-        223.79
+        401.53,
+        492.27
       ],
-      "area_px": 8025,
-      "evidence_score": 0.7993,
+      "area_px": 21851,
+      "evidence_score": 0.8135,
       "evidence": {
-        "color_apple": 0.7592,
-        "color_orange": 0.1507,
-        "texture_apple": 0.9387,
-        "texture_orange": 0.9379,
-        "shape_score": 0.6736,
-        "size_apple": 0.828,
-        "size_orange": 0.8547,
-        "apple_score": 0.7993,
-        "orange_score": 0.4666,
-        "margin": 0.3327,
+        "color_apple": 0.7087,
+        "color_orange": 0.2652,
+        "texture_apple": 0.9835,
+        "texture_orange": 0.9365,
+        "shape_score": 0.9166,
+        "size_apple": 0.8479,
+        "size_orange": 0.9068,
+        "apple_score": 0.8135,
+        "orange_score": 0.5626,
+        "margin": 0.2509,
         "reason": "accepted_apple"
       }
     },
@@ -199,28 +199,28 @@
       "instance_id": 7,
       "label": "orange",
       "bbox": [
-        614,
-        181,
-        738,
-        304
+        213,
+        273,
+        417,
+        450
       ],
       "centroid": [
-        673.82,
-        244.27
+        305.42,
+        360.68
       ],
-      "area_px": 10001,
-      "evidence_score": 0.7233,
+      "area_px": 24417,
+      "evidence_score": 0.8111,
       "evidence": {
-        "color_apple": 0.2433,
-        "color_orange": 0.5634,
-        "texture_apple": 0.9534,
-        "texture_orange": 0.9046,
-        "shape_score": 0.8945,
-        "size_apple": 0.9645,
-        "size_orange": 0.9992,
-        "apple_score": 0.5567,
-        "orange_score": 0.7233,
-        "margin": 0.1666,
+        "color_apple": 0.2864,
+        "color_orange": 0.7335,
+        "texture_apple": 0.9383,
+        "texture_orange": 0.9547,
+        "shape_score": 0.8561,
+        "size_apple": 0.771,
+        "size_orange": 0.8277,
+        "apple_score": 0.5565,
+        "orange_score": 0.8111,
+        "margin": 0.2546,
         "reason": "accepted_orange"
       }
     },
@@ -228,28 +228,28 @@
       "instance_id": 8,
       "label": "apple",
       "bbox": [
-        293,
-        240,
-        430,
-        355
+        699,
+        251,
+        907,
+        426
       ],
       "centroid": [
-        368.45,
-        304.53
+        807.47,
+        336.14
       ],
-      "area_px": 9095,
-      "evidence_score": 0.6139,
+      "area_px": 24798,
+      "evidence_score": 0.8019,
       "evidence": {
-        "color_apple": 0.4541,
-        "color_orange": 0.2701,
-        "texture_apple": 0.8987,
-        "texture_orange": 0.9593,
-        "shape_score": 0.5614,
-        "size_apple": 0.9012,
-        "size_orange": 0.9322,
-        "apple_score": 0.6139,
-        "orange_score": 0.5303,
-        "margin": 0.0836,
+        "color_apple": 0.7277,
+        "color_orange": 0.4246,
+        "texture_apple": 0.9428,
+        "texture_orange": 0.9692,
+        "shape_score": 0.8759,
+        "size_apple": 0.7605,
+        "size_orange": 0.8169,
+        "apple_score": 0.8019,
+        "orange_score": 0.6463,
+        "margin": 0.1556,
         "reason": "accepted_apple"
       }
     },
@@ -257,119 +257,60 @@
       "instance_id": 9,
       "label": "apple",
       "bbox": [
-        477,
-        369,
-        630,
-        521
+        285,
+        151,
+        433,
+        329
       ],
       "centroid": [
-        560.75,
-        444.57
+        362.74,
+        237.74
       ],
-      "area_px": 16002,
-      "evidence_score": 0.5959,
+      "area_px": 14620,
+      "evidence_score": 0.759,
       "evidence": {
-        "color_apple": 0.4062,
-        "color_orange": 0.2567,
-        "texture_apple": 0.9059,
-        "texture_orange": 0.9534,
-        "shape_score": 0.748,
-        "size_apple": 0.7036,
-        "size_orange": 0.6727,
-        "apple_score": 0.5959,
-        "orange_score": 0.5231,
-        "margin": 0.0728,
+        "color_apple": 0.6902,
+        "color_orange": 0.1704,
+        "texture_apple": 0.948,
+        "texture_orange": 0.9643,
+        "shape_score": 0.6056,
+        "size_apple": 0.8711,
+        "size_orange": 0.8245,
+        "apple_score": 0.759,
+        "orange_score": 0.4734,
+        "margin": 0.2856,
         "reason": "accepted_apple"
+      }
+    },
+    {
+      "instance_id": 10,
+      "label": "orange",
+      "bbox": [
+        364,
+        86,
+        578,
+        268
+      ],
+      "centroid": [
+        488.98,
+        167.26
+      ],
+      "area_px": 21040,
+      "evidence_score": 0.7428,
+      "evidence": {
+        "color_apple": 0.3526,
+        "color_orange": 0.6203,
+        "texture_apple": 0.8705,
+        "texture_orange": 0.9708,
+        "shape_score": 0.7018,
+        "size_apple": 0.8748,
+        "size_orange": 0.9344,
+        "apple_score": 0.5657,
+        "orange_score": 0.7428,
+        "margin": 0.1771,
+        "reason": "accepted_orange"
       }
     }
   ],
-  "uncertain_candidates": [
-    {
-      "instance_id": 1,
-      "label": "unknown",
-      "bbox": [
-        825,
-        247,
-        910,
-        305
-      ],
-      "centroid": [
-        860.57,
-        269.53
-      ],
-      "area_px": 2064,
-      "evidence_score": 0.5645,
-      "evidence": {
-        "color_apple": 0.3344,
-        "color_orange": 0.4657,
-        "texture_apple": 0.7232,
-        "texture_orange": 0.848,
-        "shape_score": 0.5087,
-        "size_apple": 0.4339,
-        "size_orange": 0.4409,
-        "apple_score": 0.4605,
-        "orange_score": 0.5645,
-        "margin": 0.104,
-        "reason": "rejected_size(r=24.0<25.4)"
-      }
-    },
-    {
-      "instance_id": 2,
-      "label": "unknown",
-      "bbox": [
-        892,
-        267,
-        978,
-        388
-      ],
-      "centroid": [
-        939.62,
-        318.03
-      ],
-      "area_px": 4468,
-      "evidence_score": 0.6247,
-      "evidence": {
-        "color_apple": 0.3579,
-        "color_orange": 0.5611,
-        "texture_apple": 0.6928,
-        "texture_orange": 0.8334,
-        "shape_score": 0.4926,
-        "size_apple": 0.5936,
-        "size_orange": 0.6078,
-        "apple_score": 0.4766,
-        "orange_score": 0.6247,
-        "margin": 0.1481,
-        "reason": "rejected_shape(circ=0.35,sol=0.67)"
-      }
-    },
-    {
-      "instance_id": 3,
-      "label": "unknown",
-      "bbox": [
-        954,
-        489,
-        1024,
-        538
-      ],
-      "centroid": [
-        994.4,
-        514.23
-      ],
-      "area_px": 1834,
-      "evidence_score": 0.5951,
-      "evidence": {
-        "color_apple": 0.3402,
-        "color_orange": 0.5076,
-        "texture_apple": 0.6413,
-        "texture_orange": 0.8075,
-        "shape_score": 0.6676,
-        "size_apple": 0.4176,
-        "size_orange": 0.424,
-        "apple_score": 0.4609,
-        "orange_score": 0.5951,
-        "margin": 0.1341,
-        "reason": "rejected_size(r=22.7<25.4)"
-      }
-    }
-  ]
+  "uncertain_candidates": []
 }

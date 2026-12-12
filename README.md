@@ -6,14 +6,14 @@ Classical computer vision system for detecting, separating, and classifying indi
 
 ## Practical Implementation (Real-World Demonstration)
 
-Tested on a real tabletop photograph (`guardex_task2_input.png`, `1024x576`) containing **5 apples** (4 red/pinkish + 1 green) and **4 oranges** across a ceramic bowl and warm wooden table, with touching fruit clusters and background clutter (cloth napkin, glass, wood grain):
+Tested on a real tabletop phone photograph (`guardex_task2_input.jpg`, `1024x768`) containing **5 apples** and **5 oranges** on a floral patterned tablecloth with background clutter (steel glass, laptop corner, maroon cloth):
 
 | Input Photograph | AETHER Annotated Output |
 | :---: | :---: |
-| ![Input Photograph](guardex_task2_input.png) | ![AETHER Annotated Output](outputs/guardex_task2_input_annotated.png) |
+| ![Input Photograph](guardex_task2_input.jpg) | ![AETHER Annotated Output](outputs/guardex_task2_input_annotated.png) |
 
-- **Detected Counts**: `Apples: 5 | Oranges: 4 | Total Fruits: 9 | Uncertain: 3` (Precision `1.000`, Recall `1.000`, F1 `1.000`, Mean IoU `0.870`)
-- **CPU Runtime**: `1166–1782 ms` on CPU
+- **Detected Counts**: `Apples: 5 | Oranges: 5 | Total Fruits: 10 | Uncertain: 0` (Precision `1.000`, Recall `1.000`, F1 `1.000`, Mean IoU `0.840`)
+- **CPU Runtime**: `~3.0 s` on CPU (`1024x768`)
 - **Full Benchmark & Ablations**: See [Testing_and_Results.md](Testing_and_Results.md)
 
 ## Project Structure
