@@ -7,18 +7,18 @@
     "apple": 5,
     "orange": 4,
     "total_fruits": 9,
-    "uncertain": 2
+    "uncertain": 3
   },
   "timing_ms": {
-    "preprocess": 95.46,
-    "superpixels_rag": 490.59,
-    "exemplars": 145.33,
-    "candidates": 137.76,
-    "separation": 112.58,
-    "hypothesis": 99.67,
-    "classify": 53.67,
-    "postprocess": 31.2,
-    "total": 1166.29
+    "preprocess": 120.07,
+    "superpixels_rag": 706.82,
+    "exemplars": 207.9,
+    "candidates": 138.57,
+    "separation": 132.61,
+    "hypothesis": 119.7,
+    "classify": 60.27,
+    "postprocess": 33.73,
+    "total": 1519.68
   },
   "detections": [
     {
@@ -85,26 +85,26 @@
       "bbox": [
         694,
         254,
-        835,
+        834,
         383
       ],
       "centroid": [
-        768.44,
-        313.5
+        768.4,
+        313.51
       ],
-      "area_px": 12395,
-      "evidence_score": 0.8537,
+      "area_px": 12387,
+      "evidence_score": 0.8543,
       "evidence": {
         "color_apple": 0.2022,
-        "color_orange": 0.8011,
-        "texture_apple": 0.9265,
+        "color_orange": 0.801,
+        "texture_apple": 0.9267,
         "texture_orange": 0.9717,
-        "shape_score": 0.8552,
-        "size_apple": 0.8784,
-        "size_orange": 0.8445,
-        "apple_score": 0.5157,
-        "orange_score": 0.8537,
-        "margin": 0.338,
+        "shape_score": 0.8602,
+        "size_apple": 0.8789,
+        "size_orange": 0.8449,
+        "apple_score": 0.5164,
+        "orange_score": 0.8543,
+        "margin": 0.3379,
         "reason": "accepted_orange"
       }
     },
@@ -118,19 +118,19 @@
         262
       ],
       "centroid": [
-        514.67,
-        202.45
+        514.66,
+        202.44
       ],
-      "area_px": 7474,
+      "area_px": 7473,
       "evidence_score": 0.8451,
       "evidence": {
         "color_apple": 0.1972,
-        "color_orange": 0.8016,
-        "texture_apple": 0.8725,
-        "texture_orange": 0.9663,
-        "shape_score": 0.8111,
-        "size_apple": 0.7909,
-        "size_orange": 0.8155,
+        "color_orange": 0.8017,
+        "texture_apple": 0.8724,
+        "texture_orange": 0.9664,
+        "shape_score": 0.811,
+        "size_apple": 0.7908,
+        "size_orange": 0.8154,
         "apple_score": 0.4872,
         "orange_score": 0.8451,
         "margin": 0.3579,
@@ -147,22 +147,22 @@
         436
       ],
       "centroid": [
-        679.69,
-        375.61
+        679.64,
+        375.6
       ],
-      "area_px": 12274,
-      "evidence_score": 0.8421,
+      "area_px": 12262,
+      "evidence_score": 0.842,
       "evidence": {
-        "color_apple": 0.7447,
-        "color_orange": 0.0885,
-        "texture_apple": 0.9886,
-        "texture_orange": 0.8226,
-        "shape_score": 0.954,
-        "size_apple": 0.8854,
-        "size_orange": 0.8514,
-        "apple_score": 0.8421,
-        "orange_score": 0.4369,
-        "margin": 0.4051,
+        "color_apple": 0.7446,
+        "color_orange": 0.0886,
+        "texture_apple": 0.9887,
+        "texture_orange": 0.823,
+        "shape_score": 0.953,
+        "size_apple": 0.8862,
+        "size_orange": 0.8521,
+        "apple_score": 0.842,
+        "orange_score": 0.437,
+        "margin": 0.405,
         "reason": "accepted_apple"
       }
     },
@@ -208,7 +208,7 @@
         673.82,
         244.27
       ],
-      "area_px": 10002,
+      "area_px": 10001,
       "evidence_score": 0.7233,
       "evidence": {
         "color_apple": 0.2433,
@@ -217,7 +217,7 @@
         "texture_orange": 0.9046,
         "shape_score": 0.8945,
         "size_apple": 0.9645,
-        "size_orange": 0.9993,
+        "size_orange": 0.9992,
         "apple_score": 0.5567,
         "orange_score": 0.7233,
         "margin": 0.1666,
@@ -257,28 +257,28 @@
       "instance_id": 9,
       "label": "apple",
       "bbox": [
-        475,
+        477,
         369,
         630,
         521
       ],
       "centroid": [
-        560.66,
-        444.58
+        560.75,
+        444.57
       ],
-      "area_px": 16021,
-      "evidence_score": 0.5955,
+      "area_px": 16002,
+      "evidence_score": 0.5959,
       "evidence": {
         "color_apple": 0.4062,
-        "color_orange": 0.2568,
-        "texture_apple": 0.9062,
-        "texture_orange": 0.9533,
-        "shape_score": 0.7442,
-        "size_apple": 0.7028,
-        "size_orange": 0.672,
-        "apple_score": 0.5955,
-        "orange_score": 0.5227,
-        "margin": 0.0729,
+        "color_orange": 0.2567,
+        "texture_apple": 0.9059,
+        "texture_orange": 0.9534,
+        "shape_score": 0.748,
+        "size_apple": 0.7036,
+        "size_orange": 0.6727,
+        "apple_score": 0.5959,
+        "orange_score": 0.5231,
+        "margin": 0.0728,
         "reason": "accepted_apple"
       }
     }
@@ -290,31 +290,60 @@
       "bbox": [
         825,
         247,
-        978,
-        388
+        910,
+        305
       ],
       "centroid": [
-        914.48,
-        302.6
+        860.57,
+        269.53
       ],
-      "area_px": 6640,
-      "evidence_score": 0.6096,
+      "area_px": 2064,
+      "evidence_score": 0.5645,
       "evidence": {
-        "color_apple": 0.3579,
-        "color_orange": 0.5373,
-        "texture_apple": 0.7071,
-        "texture_orange": 0.8409,
-        "shape_score": 0.361,
-        "size_apple": 0.7355,
-        "size_orange": 0.757,
-        "apple_score": 0.4758,
-        "orange_score": 0.6096,
-        "margin": 0.1339,
-        "reason": "rejected_shape(circ=0.23,sol=0.52)"
+        "color_apple": 0.3344,
+        "color_orange": 0.4657,
+        "texture_apple": 0.7232,
+        "texture_orange": 0.848,
+        "shape_score": 0.5087,
+        "size_apple": 0.4339,
+        "size_orange": 0.4409,
+        "apple_score": 0.4605,
+        "orange_score": 0.5645,
+        "margin": 0.104,
+        "reason": "rejected_size(r=24.0<25.4)"
       }
     },
     {
       "instance_id": 2,
+      "label": "unknown",
+      "bbox": [
+        892,
+        267,
+        978,
+        388
+      ],
+      "centroid": [
+        939.62,
+        318.03
+      ],
+      "area_px": 4468,
+      "evidence_score": 0.6247,
+      "evidence": {
+        "color_apple": 0.3579,
+        "color_orange": 0.5611,
+        "texture_apple": 0.6928,
+        "texture_orange": 0.8334,
+        "shape_score": 0.4926,
+        "size_apple": 0.5936,
+        "size_orange": 0.6078,
+        "apple_score": 0.4766,
+        "orange_score": 0.6247,
+        "margin": 0.1481,
+        "reason": "rejected_shape(circ=0.35,sol=0.67)"
+      }
+    },
+    {
+      "instance_id": 3,
       "label": "unknown",
       "bbox": [
         954,
@@ -323,23 +352,23 @@
         538
       ],
       "centroid": [
-        994.55,
-        513.72
+        994.4,
+        514.23
       ],
-      "area_px": 1884,
-      "evidence_score": 0.5944,
+      "area_px": 1834,
+      "evidence_score": 0.5951,
       "evidence": {
-        "color_apple": 0.3417,
-        "color_orange": 0.527,
-        "texture_apple": 0.5996,
-        "texture_orange": 0.7755,
-        "shape_score": 0.6371,
-        "size_apple": 0.4212,
-        "size_orange": 0.4277,
-        "apple_score": 0.448,
-        "orange_score": 0.5944,
-        "margin": 0.1465,
-        "reason": "rejected_size(r=23.0<25.4)"
+        "color_apple": 0.3402,
+        "color_orange": 0.5076,
+        "texture_apple": 0.6413,
+        "texture_orange": 0.8075,
+        "shape_score": 0.6676,
+        "size_apple": 0.4176,
+        "size_orange": 0.424,
+        "apple_score": 0.4609,
+        "orange_score": 0.5951,
+        "margin": 0.1341,
+        "reason": "rejected_size(r=22.7<25.4)"
       }
     }
   ]

@@ -8,8 +8,8 @@
 
 ---
 
-## 1. Real Guardex Task 2 Photograph Evaluation (`guardex_task2_input.jpg`)
-- **Input**: `guardex_task2_input.jpg` (`1024x576`), containing **5 apples** (4 red/pinkish + 1 green) and **4 oranges** across a white ceramic bowl and a warm wooden table, with touching fruit clusters plus non-fruit background objects (bowl, cloth napkin, glass, wood grain).
+## 1. Real Guardex Task 2 Photograph Evaluation (`guardex_task2_input.png`)
+- **Input**: `guardex_task2_input.png` (`1024x576`), containing **5 apples** (4 red/pinkish + 1 green) and **4 oranges** across a ceramic bowl and a warm wooden table, with touching fruit clusters plus non-fruit background objects (bowl, cloth napkin, glass, wood grain).
 - **Ground Truth & Exemplars**: Manually verified 9-box ground truth in `outputs/guardex_gt.json` and 3 exemplar boxes (1 red apple, 1 green apple, 1 orange) in `outputs/guardex_exemplars.json`.
 - **Outputs**:
   - `outputs/guardex_task2_input_annotated.png`
@@ -17,9 +17,9 @@
   - `outputs/guardex_task2_input_results.csv`
 
 ### Practical Implementation Visualisation
-| Original Input (`guardex_task2_input.jpg`) | AETHER Annotated Output (`outputs/guardex_task2_input_annotated.png`) |
+| Original Input (`guardex_task2_input.png`) | AETHER Annotated Output (`outputs/guardex_task2_input_annotated.png`) |
 | :---: | :---: |
-| ![Input Photograph](guardex_task2_input.jpg) | ![AETHER Annotated Output](outputs/guardex_task2_input_annotated.png) |
+| ![Input Photograph](guardex_task2_input.png) | ![AETHER Annotated Output](outputs/guardex_task2_input_annotated.png) |
 
 ### Measured Detection & Classification Results (IoU ≥ 0.40)
 | Method | Predicted | TP | Precision | Recall | F1 | Class Acc | Mean BBox IoU | CPU Time (ms) |
