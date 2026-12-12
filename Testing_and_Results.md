@@ -16,6 +16,11 @@
   - `outputs/guardex_task2_input_results.json`
   - `outputs/guardex_task2_input_results.csv`
 
+### Practical Implementation Visualisation
+| Original Input (`guardex_task2_input.jpg`) | AETHER Annotated Output (`outputs/guardex_task2_input_annotated.png`) |
+| :---: | :---: |
+| ![Input Photograph](guardex_task2_input.jpg) | ![AETHER Annotated Output](outputs/guardex_task2_input_annotated.png) |
+
 ### Measured Detection & Classification Results (IoU ≥ 0.40)
 | Method | Predicted | TP | Precision | Recall | F1 | Class Acc | Mean BBox IoU | CPU Time (ms) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
