@@ -8,18 +8,17 @@
 
 ---
 
-## 1. Real Guardex Task 2 Photograph Evaluation (`guardex_task2_input.jpg`)
+## 1. Real-Photo Evaluation (`guardex_task2_input.jpg`)
+| Original Input (`guardex_task2_input.jpg`) | AETHER Annotated Output (`outputs/guardex_task2_input_annotated.png`) |
+| :---: | :---: |
+| ![Input Photograph](guardex_task2_input.jpg) | ![AETHER Annotated Output](outputs/guardex_task2_input_annotated.png) |
+
 - **Input**: `guardex_task2_input.jpg` (`1024x768`), a real phone photograph containing **5 apples** and **5 oranges** on a floral patterned tablecloth alongside non-fruit background objects (steel glass, laptop corner, maroon cloth).
 - **Ground Truth & Exemplars**: Manually verified 10-box ground truth in `outputs/guardex_gt.json` and 2 exemplar boxes (1 apple, 1 orange) in `outputs/guardex_exemplars.json`.
 - **Outputs**:
   - `outputs/guardex_task2_input_annotated.png`
   - `outputs/guardex_task2_input_results.json`
   - `outputs/guardex_task2_input_results.csv`
-
-### Practical Implementation Visualisation
-| Original Input (`guardex_task2_input.jpg`) | AETHER Annotated Output (`outputs/guardex_task2_input_annotated.png`) |
-| :---: | :---: |
-| ![Input Photograph](guardex_task2_input.jpg) | ![AETHER Annotated Output](outputs/guardex_task2_input_annotated.png) |
 
 ### Measured Detection & Classification Results (IoU ≥ 0.40)
 | Method | Predicted | TP | Precision | Recall | F1 | Class Acc | Mean BBox IoU | CPU Time (ms) |
